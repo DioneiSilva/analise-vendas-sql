@@ -1,0 +1,11 @@
+id,data_vendaid,data_venda,cidade,produto,categoria,qtd_vendida,preco_unitario,faturamento
+1,2024-01-10,Curitiba,Notebook,Eletrônicos,2,3500,7000
+2,2024-01-12,Florianópolis,Mouse,Eletrônicos,10,50,500
+3,2024-02-05,Curitiba,Teclado,Eletrônicos,5,150,750
+4,2024-02-20,São Paulo,Monitor,Eletrônicos,3,1200,3600
+5,2024-03-15,Curitiba,Cadeira,Móveis,1,900,900
+6,2024-03-18,Florianópolis,Mesa,Móveis,2,700,1400
+7,2024-04-01,São Paulo,Notebook,Eletrônicos,1,3500,3500
+8,2024-04-10,Curitiba,Mouse,Eletrônicos,8,50,400
+9,2024-05-05,Florianópolis,Monitor,Eletrônicos,2,1200,2400
+10,2024-05-20,São Paulo,Teclado,Eletrônicos,4,150,600
